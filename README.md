@@ -1,2 +1,0 @@
-# -Memo-strong-
-Crypt
